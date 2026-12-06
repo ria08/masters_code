@@ -1,0 +1,79 @@
+metric,method,mean_diff_vs_CQR,n_seeds,seeds_lower,seeds_higher
+Winkler_log,Point RF + split conformal,1.7090646598245463,20,0,20
+Winkler_log,Point LGBM + split conformal,1.7428769041947205,20,0,20
+Winkler_log,Point LGBM + locally weighted conformal,0.20641795277355152,20,0,20
+Winkler_log,LGBM quantile (uncalibrated),0.06209366098856197,20,1,19
+Winkler_log,QRF (uncalibrated),-0.10981525250174615,20,16,4
+Winkler_log,QRF + CQR,-0.10770708069719159,20,16,4
+Winkler_log,ICQR (PI-weighted clusters),-0.0009179100694483688,20,9,11
+Winkler_log,ICQR (unweighted clusters),0.0026842771618088125,20,9,11
+Winkler_log,ICQR (volatility clusters),0.006373002236770442,20,8,12
+Winkler_log,UACQR-S,-0.02536725176562269,20,13,7
+Winkler_log,UACQR-P,-0.01903107600524967,20,12,8
+Winkler_log,ICQR + UACQR-S,-0.018134070331326524,20,13,7
+Winkler_log,ICQR + UACQR-P,0.2189297058129563,20,8,12
+MedianWidth_log,Point RF + split conformal,1.0518961895855423,20,0,20
+MedianWidth_log,Point LGBM + split conformal,1.0181576832067254,20,0,20
+MedianWidth_log,Point LGBM + locally weighted conformal,-0.143878049847477,20,17,3
+MedianWidth_log,LGBM quantile (uncalibrated),-0.28301768453490067,20,20,0
+MedianWidth_log,QRF (uncalibrated),0.18406444565860955,20,1,19
+MedianWidth_log,QRF + CQR,0.17433818745074015,20,1,19
+MedianWidth_log,ICQR (PI-weighted clusters),0.022042049513278837,20,5,15
+MedianWidth_log,ICQR (unweighted clusters),0.01706448594052794,20,6,14
+MedianWidth_log,ICQR (volatility clusters),0.02626827539381149,20,3,17
+MedianWidth_log,UACQR-S,0.035316218537608024,20,5,15
+MedianWidth_log,UACQR-P,0.0688279655413746,20,1,19
+MedianWidth_log,ICQR + UACQR-S,0.06620397539438556,20,5,15
+MedianWidth_log,ICQR + UACQR-P,0.3658787147204309,20,4,16
+CovGap_vol,Point RF + split conformal,0.14760126385579614,20,0,20
+CovGap_vol,Point LGBM + split conformal,0.15064694913498397,20,0,20
+CovGap_vol,Point LGBM + locally weighted conformal,0.007267947788252366,20,4,14
+CovGap_vol,LGBM quantile (uncalibrated),0.03073474567491972,20,1,19
+CovGap_vol,QRF (uncalibrated),0.0030498290686832965,20,7,13
+CovGap_vol,QRF + CQR,0.009134724955972234,20,7,13
+CovGap_vol,ICQR (PI-weighted clusters),-0.0009364964259815645,20,8,6
+CovGap_vol,ICQR (unweighted clusters),0.0011286646638350717,20,4,11
+CovGap_vol,ICQR (volatility clusters),-0.001863410338754795,20,6,8
+CovGap_vol,UACQR-S,-0.000777737490935465,20,8,7
+CovGap_vol,UACQR-P,-0.000525225318553818,20,7,9
+CovGap_vol,ICQR + UACQR-S,-0.00350694084740496,20,11,7
+CovGap_vol,ICQR + UACQR-P,-0.002015694602714185,20,7,10
+CovGap_center,Point RF + split conformal,0.20102947270278673,20,0,20
+CovGap_center,Point LGBM + split conformal,0.2096589143271522,20,0,20
+CovGap_center,Point LGBM + locally weighted conformal,0.006665026416658027,20,6,14
+CovGap_center,LGBM quantile (uncalibrated),0.038160416450844316,20,1,19
+CovGap_center,QRF (uncalibrated),0.008542163058116604,20,7,13
+CovGap_center,QRF + CQR,0.011486325494664839,20,6,14
+CovGap_center,ICQR (PI-weighted clusters),0.0020957215373459013,20,7,5
+CovGap_center,ICQR (unweighted clusters),0.0005967056873510789,20,4,9
+CovGap_center,ICQR (volatility clusters),-0.00024940433026002793,20,6,9
+CovGap_center,UACQR-S,0.0021195483269449812,20,8,12
+CovGap_center,UACQR-P,0.0020871749715114353,20,8,12
+CovGap_center,ICQR + UACQR-S,0.001091370558375615,20,8,11
+CovGap_center,ICQR + UACQR-P,0.0032285299906764653,20,5,14
+MIoU_heuristic,Point RF + split conformal,-0.15620523659160673,20,20,0
+MIoU_heuristic,Point LGBM + split conformal,-0.15229066641752054,20,20,0
+MIoU_heuristic,Point LGBM + locally weighted conformal,-0.016058779530293034,20,17,3
+MIoU_heuristic,LGBM quantile (uncalibrated),-0.03400826076988587,20,20,0
+MIoU_heuristic,QRF (uncalibrated),0.01984566486561152,20,1,19
+MIoU_heuristic,QRF + CQR,0.018990361313051533,20,2,18
+MIoU_heuristic,ICQR (PI-weighted clusters),-0.0021655009642487953,20,13,7
+MIoU_heuristic,ICQR (unweighted clusters),-0.0022260932696467227,20,17,3
+MIoU_heuristic,ICQR (volatility clusters),-0.0017809260908875802,20,12,8
+MIoU_heuristic,UACQR-S,-0.006499934889548797,20,16,4
+MIoU_heuristic,UACQR-P,-0.007541842513203417,20,15,5
+MIoU_heuristic,ICQR + UACQR-S,-0.007499370550199924,20,17,3
+MIoU_heuristic,ICQR + UACQR-P,-0.02504408128536657,20,17,3
+PICP,Point RF + split conformal,-0.00010183299389002754,20,10,9
+PICP,Point LGBM + split conformal,-0.0017820773930753652,20,11,8
+PICP,Point LGBM + locally weighted conformal,-0.003564154786150714,20,11,7
+PICP,LGBM quantile (uncalibrated),-0.04745417515274948,20,20,0
+PICP,QRF (uncalibrated),0.021588594704684317,20,2,18
+PICP,QRF + CQR,0.012525458248472504,20,4,15
+PICP,ICQR (PI-weighted clusters),0.0013747454175152718,20,7,11
+PICP,ICQR (unweighted clusters),-0.0004582484725051073,20,9,10
+PICP,ICQR (volatility clusters),0.00045824847250508505,20,10,9
+PICP,UACQR-S,-0.00025458248472507437,20,8,9
+PICP,UACQR-P,0.0009164969450101701,20,7,13
+PICP,ICQR + UACQR-S,0.00010183299389000533,20,8,11
+PICP,ICQR + UACQR-P,0.0038696537678207686,20,7,13
